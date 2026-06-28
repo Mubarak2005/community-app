@@ -11,7 +11,7 @@ function Footer({ setPage }) {
               <div className="w-8 h-8 rounded-lg bg-emerald-500 flex items-center justify-center">
                 <Heart size={16} className="text-white" />
               </div>
-              <p className="font-bold">Community Contribution Network</p>
+              <p className="font-bold">Udgam Helping Hands</p>
             </div>
             <p className="text-slate-400 text-sm leading-relaxed">Empowering communities through shared humanity — one contribution at a time.</p>
           </div>
@@ -33,7 +33,7 @@ function Footer({ setPage }) {
           </div>
         </div>
         <div className="border-t border-slate-700 pt-6 text-center text-sm text-slate-500">
-          © 2025 Community Contribution & Volunteer Management System. Made with ❤️ for a better world.
+          © 2025 Udgam Helping Hands. Made with ❤️ for a better world.
         </div>
       </div>
     </footer>

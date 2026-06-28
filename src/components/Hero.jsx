@@ -2,17 +2,17 @@ import { Heart, ChevronRight, Users } from "lucide-react";
 
 function Hero({ onContribute, onVolunteer }) {
   return (
-    <section id="home" className="min-h-screen w-full flex justify-between items-center pt-20 bg-[url('/public/hands.png')] bg-cover bg-no-repeat bg-center">
+    <section id="home" className="min-h-screen w-full flex justify-between items-center pt-20 bg-[url('/public/hands.png')] md:bg-cover bg-no-repeat bg-center">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 py-16 grid md:grid-cols-2 gap-12 2xl:gap-20 items-center">
         <div>
           <span className="inline-flex items-center gap-2 bg-emerald-100 text-emerald-700 text-xs font-semibold px-3 py-1 rounded-full mb-6">
             <Heart size={12} /> Making a Difference Together
           </span>
-          <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-black leading-tight mb-5">
+          <h1 className="text-5xl leading-none sm:text-5xl lg:text-6xl font-extrabold text-black md:leading-tight mb-5">
             Small Contributions<br />
-            <span className="">Create</span> Big Smiles
+            <span className="text-emerald-500">Create</span> Big Smiles
           </h1>
-          <p className="text-black text-lg leading-relaxed mb-8 max-w-lg">
+          <p className="text-black text-base leading-relaxed mb-8 max-w-lg">
             Support children and needy families through food sponsorship, clothes donation, educational materials, 
             and volunteer service — all registered in minutes from your phone.
           </p>
